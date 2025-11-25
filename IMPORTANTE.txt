@@ -1,0 +1,12 @@
+npm install react-router-dom react-icons swiper
+npm install react-hook-form
+Para instalar o router, icon e swiper para os carrossel.
+contas para testes:
+senhaForte123
+admin.jhony@admin.com - principal para criar eventos
+admin.isabell@admin.com - secundaria para criar eventos
+organizador.inc@gmail.com - principal para criar eventos em apresentacao e feira
+usuario.comum@gmail.com - principal para ver eventos e avalair sem ser organizador
+Deixar todas as classes em ingles para manter um padrao e se acostumar com trabalhos de fora
+algumas coisas estao acusando erro mas tao funcionando por algum motivo entao eu n vou mexer mais nao
+Algumas partes estao em colaborador(collaborator) por conta que o divaney!!!!!!!!!!!!!!!!

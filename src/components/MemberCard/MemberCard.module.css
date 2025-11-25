@@ -1,0 +1,57 @@
+.card {
+  background-color: var(--bg-secondary);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  text-align: center;
+  padding: 2rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translate(
+    calc(var(--shadow-offset) * -1),
+    calc(var(--shadow-offset) * -1)
+  );
+  border: var(--border-width) solid var(--border-color);
+  box-shadow: var(--shadow-offset) var(--shadow-offset) 0px var(--border-color);
+}
+
+.memberImage {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: var(--border-width) solid var(--border-color);
+  object-fit: cover;
+  margin: 0 auto 1.5rem auto;
+}
+
+.memberName {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.memberRole {
+  color: var(--text-secondary);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  white-space: pre-line;
+}
+
+.socialLinks {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.socialLinks a {
+  color: var(--text-secondary);
+  font-size: 1.5rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.socialLinks a:hover {
+  color: var(--color-primary);
+  transform: scale(1.2);
+}

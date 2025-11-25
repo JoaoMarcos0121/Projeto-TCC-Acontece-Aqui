@@ -1,0 +1,109 @@
+.heroContent {
+  padding: 0 1rem;
+}
+.heroTitle {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+  text-shadow: var(--shadow-offset) var(--shadow-offset) 0px #fff;
+}
+.heroSubtitle {
+  font-size: 1.25rem;
+  max-width: 700px;
+  margin: 0 auto 2rem auto;
+}
+.teamSection {
+  padding: 4rem 0;
+}
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.sectionTitle {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+.sectionSubtitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+.teamGrid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+}
+.aboutSection {
+  padding: 4rem 0;
+  background-color: var(--bg-secondary);
+}
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+@media (min-width: 992px) {
+  .aboutGrid {
+    grid-template-columns: 1fr 2fr;
+  }
+}
+.logoContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.aboutLogo {
+  width: 400px;
+  height: 400px;
+  object-fit: contain;
+  background-color: var(--bg-secondary);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  transition: all 0.2s ease-out;
+}
+.aboutLogo:hover {
+  transform: translate(
+    calc(var(--shadow-offset) * -1),
+    calc(var(--shadow-offset) * -1)
+  );
+  box-shadow: var(--shadow-offset) var(--shadow-offset) 0px var(--border-color);
+}
+.textContent h2 {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+.textContent h3 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+.textContent p {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+.contactButtonContainer {
+  margin-top: 2rem;
+}
+
+@media (min-width: 768px) {
+  .teamGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .teamGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

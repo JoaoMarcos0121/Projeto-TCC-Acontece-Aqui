@@ -1,0 +1,26 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.56rem 2rem;
+  background-color: var(--bg-primary);
+  border-bottom: var(--border-width) solid var(--border-color);
+}
+.welcomeMessage {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+.welcomeMessage strong {
+  color: var(--text-primary);
+}
+.actions {
+  display: flex;
+  align-items: center;
+}
+.themeToggle {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  cursor: pointer;
+}

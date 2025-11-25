@@ -1,0 +1,183 @@
+.modalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7); /* Fundo semi-transparente */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000; /* Garante que fique acima de outros componentes */
+  padding: 1rem;
+}
+
+.modalContent {
+  background-color: var(--bg-primary);
+  padding: 2.5rem;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-offset) var(--shadow-offset) 0px var(--shadow-color);
+  max-width: 600px;
+  width: 100%;
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  /* overflow: scroll; */
+  /* deixar o overflow dependendo do qnt de texto */
+}
+
+::-webkit-scrollbar{
+  color: rgb(0, 0, 0);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 80px;
+}
+
+.closeButton {
+  position: absolute;
+  top: 0.8rem;
+  right: 0.5rem;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.closeButton:hover {
+  color: var(--color-primary);
+}
+
+.modalImage {
+  width: 100%;
+  max-height: 250px;
+  object-fit: fill;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  margin-bottom: 1.5rem;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.modalTitle {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  color: var(--color-primary);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+ .modalDescription{
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: var(--border-width) solid var(--bg-secondary);
+}
+
+.modalInfo p {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+.modalInfo p strong {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+.modalInfo svg {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.modalDescription h3 {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+.modalDescription p {
+  line-height: 1.6;
+  color: var(--text-secondary);
+  word-break: break-word;
+}
+
+.imagePlaceholder {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  object-fit: fill; 
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-secondary);
+  border: var(--border-width) dashed var(--border-color);
+  border-radius: var(--border-radius);
+  color: var(--text-secondary);
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.reviewForm {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: var(--border-width) solid var(--bg-secondary);
+}
+.reviewTitle {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+.reviewForm p {
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+.reviewForm textarea {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  background-color: var(--bg-secondary);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  color: var(--text-primary);
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+.submitReviewButton {
+  /* Reutiliza o estilo de botão que você já tem */
+  width: 100%;
+  padding: 0.9rem 1.8rem;
+  font-size: 1.1rem;
+  font-family: var(--font-body);
+  font-weight: 700;
+  background-color: var(--color-primary);
+  color: var(--bg-primary);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  cursor: pointer;
+}
+
+/* Estilos para o Input de Estrelas */
+.starInput {
+  display: flex;
+  gap: 0.25rem;
+  font-size: 1.8rem;
+  color: var(--color-accent);
+  margin-bottom: 1rem;
+}
+.starInput input[type="radio"] {
+  display: none; /* Esconde o botão de rádio real */
+}
+.starInput label {
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+.starInput label:hover {
+  transform: scale(1.2);
+}

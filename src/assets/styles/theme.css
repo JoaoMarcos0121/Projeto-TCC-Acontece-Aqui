@@ -1,0 +1,70 @@
+:root {
+  /* --- coisas basicas --- */
+  --font-body: "Inter", sans-serif;
+  --font-heading: "Bungee", sans-serif;
+  --border-width: 3px;
+  --shadow-offset: 4px;
+  --border-radius: 2px;
+
+  /* --- TEMA CLARO --- */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+
+  --text-primary: #000000;
+  --text-secondary: #6c757d;
+
+  --color-primary: #ff5a33;
+  --color-primary-hover: #e14b29;
+
+  --color-secondary: #d42d43;
+  --color-secondary-hover: #b92639;
+
+  --color-accent: #fed937;
+
+  --border-color: #000000;
+  --shadow-color: #000000;
+  --calendar-icon-filter: invert(0.5) sepia(1) saturate(5) hue-rotate(0deg)
+    brightness(1);
+}
+
+[data-theme="dark"] {
+  /* --- TEMA ESCURO --- */
+  --bg-primary: #0f0d1a;
+  --bg-secondary: #1a1625;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+
+  --color-primary: #00aaff;
+  --color-primary-hover: #56cdff;
+
+  --color-secondary: #56cdff;
+  --color-secondary-hover: #56cdff;
+
+  --color-accent: #a78bfa;
+
+  --border-color: #ffffff;
+  --shadow-color: #ffffff;
+  --calendar-icon-filter: invert(0.5) sepia(1) saturate(5) hue-rotate(190deg)
+    brightness(1.2);
+}
+
+/* Classes utilitárias para diferentes tipos de eventos, mas acho que nem vamos usar, mas ta ai */
+.event-social {
+  color: var(--accent-pink);
+}
+.event-cultural {
+  color: var(--accent-purple);
+}
+.event-esportivo {
+  color: var(--accent-orange);
+}
+.event-corporativo {
+  color: var(--accent-teal);
+}
+.event-religioso {
+  color: var(--color-secondary);
+}
+.event-educacional {
+  color: var(--color-primary);
+}

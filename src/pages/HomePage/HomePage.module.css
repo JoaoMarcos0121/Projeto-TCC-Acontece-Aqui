@@ -1,0 +1,56 @@
+.heroContent {
+  padding: 0 1rem;
+}
+.heroTitle {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+  text-shadow: var(--shadow-offset) var(--shadow-offset) 0px
+    #fff;
+}
+.heroSubtitle {
+  font-size: 1.25rem;
+  max-width: 600px;
+  margin: 0 auto 2rem auto;
+}
+.carouselSection {
+  padding: 3rem 0;
+}
+.sectionTitle {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  text-align: center;
+  font-size: 2.9rem;
+  color: var(--color-primary);
+  margin-bottom: 2.5rem;
+  text-shadow: var(--shadow-offset) var(--shadow-offset) 0px
+    #fff;
+}
+.swiperContainer {
+  padding-bottom: 3rem !important;
+}
+
+.swiperContainer :global(.swiper-pagination-bullet) {
+  background-color: var(--text-secondary);
+  width: 20px;
+  height: 20px;
+  border: var(--border-width) solid var(--border-color);
+  opacity: 1;
+}
+.swiperContainer :global(.swiper-pagination-bullet-active) {
+  background-color: var(--color-primary);
+}
+
+.infoText {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+}
+.errorText {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--color-secondary);
+  font-weight: 600;
+}

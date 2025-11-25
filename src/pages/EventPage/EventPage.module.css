@@ -1,0 +1,89 @@
+.eventosPage {
+  padding: 4rem 0; 
+  min-height: 70vh; 
+}
+
+.headerSection {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+  text-shadow: var(--shadow-offset) var(--shadow-offset) 0px
+    #fff;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.filterBar {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.filterBar:hover{
+  color: red;
+}
+
+.filterButton, .activeFilter {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.6rem 1.5rem;
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filterButton {
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+}
+
+.filterButton:hover {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transform: translate(calc(var(--shadow-offset) * -1), calc(var(--shadow-offset) * -1));
+  box-shadow: var(--shadow-offset) var(--shadow-offset) 0px var(--shadow-color);
+}
+
+.activeFilter {
+  background-color: var(--color-primary);
+  color: var(--bg-primary);
+  border-color: var(--color-primary);
+}
+
+.activeFilter:hover{
+  transform: translate(calc(var(--shadow-offset) * -1), calc(var(--shadow-offset) * -1));
+  box-shadow: var(--shadow-offset) var(--shadow-offset) 0px var(--shadow-color);
+}
+
+.eventsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  justify-content: start; 
+}
+
+.infoText, .errorText {
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 2rem;
+  color: var(--text-secondary);
+}
+
+.errorText {
+  color: var(--color-secondary);
+  font-weight: 600;
+}

@@ -1,0 +1,19 @@
+.parallax {
+  position: relative;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  color: white;
+  padding: 3rem 0;
+}
+.overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(39, 37, 37, 0.556);
+}
+.content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}

@@ -1,0 +1,12 @@
+.starDisplay {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.stars {
+  color: var(--color-primary); /* Amarelo no modo claro, Roxo no escuro */
+}
+.count {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
